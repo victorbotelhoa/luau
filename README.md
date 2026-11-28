@@ -30,6 +30,10 @@ Alternatively, you can use one of the packaged distributions (note that these ar
 
 After installing, you will want to validate the installation was successful by running the test case [here](https://luau.org/getting-started).
 
+### Ecosystem
+
+**[Lute](https://lute.luau.org/)**: A standalone runtime for Luau, developed by the official Luau team. It extends Luau beyond the Roblox ecosystem, providing a comprehensive set of built-in capabilities, including filesystem operations, networking, cryptography, and process management.
+
 ## Building
 
 On all platforms, you can use CMake to run the following commands to build Luau binaries from source:
